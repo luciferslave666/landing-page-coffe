@@ -12,9 +12,7 @@ Ini adalah proyek pertama dari tantangan, yaitu sebuah landing page statis untuk
 
 ### 🚀 Live Demo
 
-[Lihat Demo Langsung](https://landing-page-coffe-omega.vercel.app/)  ### 📸 Tampilan
-
-![Tampilan Landing Page Kopi Senja](https://github.com/luciferslave666/landing-page-coffe/assets/81861788/e006626f-9988-466d-a774-a62706e2a2c7) ### ✨ Fitur Utama
+[Lihat Demo Langsung]([https://landing-page-coffe-omega.vercel.app/](https://landing-page-coffe-one.vercel.app/))  ### 📸 Tampilan
 
 - **Navbar Fixed**: Navigasi yang tetap terlihat di bagian atas halaman saat di-scroll.
 - **Hero Section**: Bagian pembuka dengan gambar latar belakang kopi yang menarik dan ajakan untuk bertindak (call-to-action).
@@ -39,5 +37,3 @@ Ini adalah proyek pertama dari tantangan, yaitu sebuah landing page statis untuk
 3.  **Buka file `index.html` di browser favorit Anda.**
 
 ---
-
-**Lanjut ke Hari 2: Aplikasi Kalkulator!**
